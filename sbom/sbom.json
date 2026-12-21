@@ -33,7 +33,7 @@
       },
       "name": "lib-max7219",
       "version": "0.0",
-      "description": "What this library does.",
+      "description": "Platform independent driver for the MAX7219 LED display driver, for a 4 digit seven-segment display.",
       "licenses": [
         {
           "expression": "MIT"
